@@ -3,7 +3,16 @@
   "version": "1.0.0",
   "private": true,
   "description": "ERC-721 single-edition contract and tests for VØID — GENESIS / Nebula Core #001",
-  "scripts": {"test": "hardhat test", "compile": "hardhat compile"},
-  "devDependencies": {"@nomicfoundation/hardhat-toolbox": "5.0.0", "hardhat": "2.22.17"},
-  "dependencies": {"@openzeppelin/contracts": "5.0.2"}
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "5.0.0",
+    "hardhat": "2.22.17",
+    "dotenv": "^16.4.5"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.0.2"
+  }
 }
