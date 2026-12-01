@@ -24,12 +24,12 @@ async function pinFile(filePath, name, mimeType) {
 }
 
 const htmlPath = path.join(root, "media", "nebula-core-001.html");
-const imagePath = path.join(root, "media", "nebula-core-001-preview.svg");
+const imagePath = path.join(root, "media", "void-genesis-cover-optimized.jpg");
 if (!fs.existsSync(htmlPath) || !fs.existsSync(imagePath)) throw new Error("Required artwork files are missing.");
 
 const [artworkCid, imageCid] = await Promise.all([
   pinFile(htmlPath, "nebula-core-001.html", "text/html"),
-  pinFile(imagePath, "nebula-core-001-preview.svg", "image/svg+xml")
+  pinFile(imagePath, "void-genesis-cover-optimized.jpg", "image/jpeg")
 ]);
 
 const metadata = {
