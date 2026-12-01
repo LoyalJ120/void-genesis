@@ -1,0 +1,25 @@
+name: Pin VØID Genesis artwork to IPFS
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Upload artwork and metadata to Pinata
+        env:
+          PINATA_API_KEY: ${{ secrets.PINATA_API_KEY }}
+          PINATA_API_SECRET: ${{ secrets.PINATA_API_SECRET }}
+        run: node scripts/pinata-upload.mjs
+      - name: Save generated metadata
+        uses: actions/upload-artifact@v4
+        with:
+          name: void-genesis-ipfs-metadata
+          path: metadata.generated.json
+          if-no-files-found: error
