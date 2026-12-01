@@ -1,28 +1,24 @@
 # VØID — GENESIS | Nebula Core #001
-## Estado de preparación
 
 Actualizado: 2026-12-01
 
-### Confirmado
-- Pieza: Nebula Core — Chromatic V3.
-- Colección: VØID — GENESIS.
-- Estándar propuesto: ERC-721; Solidity 0.8.24; OpenZeppelin 5.0.2.
-- Nombre/símbolo: VØID — GENESIS / VOID.
-- Token ID: 1; el contrato limita la acuñación a una sola pieza.
-- Wallet indicada para propietario y receptor: 0x346deF0E597743790b71a9156C8A680FC76346aA.
+## Publicado en GitHub
+Repositorio: https://github.com/LoyalJ120/void-genesis
 
-### Validaciones locales
-- Sintaxis JavaScript de Hardhat config y pruebas: correcta.
-- package.json: JSON válido.
-- npm install no pudo completarse en este entorno por fallo DNS EAI_AGAIN al resolver registry.npmjs.org.
-- No hay compilador Solidity disponible en este entorno.
+Incluye el HTML interactivo Three.js, metadata de ejemplo, contrato ERC-721, configuración de despliegue, proyecto Hardhat, pruebas, guías, checklist y workflow de GitHub Actions.
 
-### Pendiente
-- Compilar Solidity y ejecutar pruebas Hardhat.
-- Desplegar y probar primero en Sepolia.
-- Subir HTML, portada y metadata a IPFS; reemplazar los CID de ejemplo.
-- Verificar el render en OpenSea.
-- Mainnet y mint requieren aprobación expresa posterior.
+## Validaciones conocidas
+- Sintaxis JavaScript de la configuración Hardhat y del archivo de pruebas: revisada con `node --check` antes de la carga.
+- `package.json`: JSON válido.
+- La instalación npm en el entorno de preparación falló por DNS `EAI_AGAIN` al resolver `registry.npmjs.org`; por ello no se pudo compilar Solidity ni ejecutar Hardhat localmente.
+- GitHub Actions está configurado para compilar y probar en cada push/PR que afecte `contract-project/`. No declarar CI exitoso hasta comprobar un run verde.
 
-### Seguridad
-No se han firmado transacciones, desplegado contratos, acuñado tokens ni gastado fondos. Nunca almacenar claves privadas ni frases semilla en este repositorio.
+## Pendiente
+- Confirmar ejecución exitosa de CI (compilación y pruebas).
+- Revisar la obra en navegador de escritorio y móvil; requiere WebGL e internet para cargar Three.js desde CDN.
+- Crear portada final; subir HTML, portada y metadata a IPFS; reemplazar los CID de ejemplo.
+- Desplegar y probar primero en Sepolia; comprobar metadata y render en OpenSea.
+- Mainnet y acuñación real requieren autorización explícita posterior.
+
+## Seguridad
+El contrato no está auditado. No se han desplegado contratos, acuñado tokens, firmado transacciones ni gastado fondos. Nunca almacenar claves privadas o frases semilla en este repositorio.
