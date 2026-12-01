@@ -1,0 +1,14 @@
+{
+  "network_target": "Ethereum Mainnet",
+  "test_network": "Sepolia",
+  "standard": "ERC-721",
+  "contract_name": "VØID — GENESIS",
+  "symbol": "VOID",
+  "token_id": 1,
+  "max_supply": 1,
+  "initial_owner": "0x346deF0E597743790b71a9156C8A680FC76346aA",
+  "mint_recipient": "0x346deF0E597743790b71a9156C8A680FC76346aA",
+  "deployment_status": "NOT_DEPLOYED",
+  "mint_status": "NOT_MINTED",
+  "note": "Address supplied by the user. Verify it in MetaMask before any transaction. No private key or seed phrase is required."
+}
