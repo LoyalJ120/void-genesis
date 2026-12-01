@@ -11,7 +11,7 @@ contract VOIDGenesis001 is ERC721URIStorage, Ownable {
     error InvalidRecipient();
 
     constructor(address initialOwner)
-        ERC721("VØID — GENESIS", "VOID")
+        ERC721(unicode"VØID — GENESIS", "VOID")
         Ownable(initialOwner)
     {}
 
