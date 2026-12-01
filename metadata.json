@@ -1,0 +1,16 @@
+{
+  "name": "Nebula Core #001",
+  "description": "A singular interactive cosmic artifact from VØID — GENESIS. Nebula Core explores the turbulent boundary between stellar birth, ionized gas, and gravitational darkness. The artwork is designed to be explored in motion: orbit the phenomenon and move closer to its luminous filaments.",
+  "image": "ipfs://REPLACE_WITH_PREVIEW_IMAGE_CID/nebula-core-001.png",
+  "animation_url": "ipfs://REPLACE_WITH_ARTWORK_CID/nebula-core-001.html",
+  "external_url": "https://REPLACE_WITH_PROJECT_SITE",
+  "attributes": [
+    {"trait_type": "Collection", "value": "VØID — GENESIS"},
+    {"trait_type": "Artifact", "value": "Nebula Core"},
+    {"trait_type": "Edition", "value": "1/1"},
+    {"trait_type": "Medium", "value": "Interactive 3D generative artwork"},
+    {"trait_type": "Interaction", "value": "Orbit and zoom"},
+    {"trait_type": "Colorway", "value": "Chromatic"}
+  ],
+  "background_color": "030609"
+}
