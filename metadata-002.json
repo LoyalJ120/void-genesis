@@ -1,0 +1,33 @@
+{
+  "name": "Event Horizon #002",
+  "description": "A one-of-one interactive generative 3D artifact from VØID — GENESIS. Explore the animated composition by orbiting and zooming.",
+  "image": "https://loyalj120.github.io/void-genesis/media/void-genesis-cover-optimized.jpg",
+  "animation_url": "https://loyalj120.github.io/void-genesis/media/event-horizon-002.html",
+  "attributes": [
+    {
+      "trait_type": "Collection",
+      "value": "VØID — GENESIS"
+    },
+    {
+      "trait_type": "Artifact",
+      "value": "Event Horizon"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "1/1"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Interactive 3D generative artwork"
+    },
+    {
+      "trait_type": "Interaction",
+      "value": "Orbit and zoom"
+    },
+    {
+      "trait_type": "Colorway",
+      "value": "Event Horizon"
+    }
+  ],
+  "background_color": "030609"
+}
