@@ -1,22 +1,29 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VØID — Stellar Nursery #002</title>
 <style>
-*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#030610}canvas{position:fixed;inset:0;width:100%;height:100%;display:block}.brand,.meta,.hint{position:fixed;color:#dce7ef;font-family:Arial,sans-serif;pointer-events:none;text-shadow:0 0 18px #91b9d455}.brand{top:25px;left:30px;font-size:17px;font-weight:600;letter-spacing:.34em}.meta{top:27px;right:30px;text-align:right;font-size:9px;line-height:1.9;letter-spacing:.2em;color:#b8c8d5}.hint{bottom:22px;left:30px;font-size:9px;letter-spacing:.18em;color:#aab9ca}@media(max-width:600px){.brand{top:16px;left:16px}.meta{top:17px;right:16px;font-size:7px}.hint{left:16px;bottom:16px;font-size:8px}}
-</style></head><body><canvas id="sky"></canvas><div class="brand">VØID</div><div class="meta">GENESIS COLLECTION<br>ARTIFACT 002 — STELLAR NURSERY</div><div class="hint">A QUIET PLACE AMONG THE STARS</div>
-<script>
-(()=>{const canvas=document.getElementById('sky'),ctx=canvas.getContext('2d');let w,h,dpr,stars=[],dust=[],t=0;
-function resize(){w=innerWidth;h=innerHeight;dpr=Math.min(devicePixelRatio||1,2);canvas.width=w*dpr;canvas.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);stars=Array.from({length:Math.round(w*h/950)},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.15+.2,a:Math.random()*.55+.12,p:Math.random()*6.28}));dust=Array.from({length:180},()=>({x:(Math.random()-.5)*1.1,y:(Math.random()-.5)*.72,s:Math.random()*1.4+.2,a:Math.random()*6.28}));}
-function cloud(x,y,rx,ry,color,alpha){const g=ctx.createRadialGradient(x,y,0,x,y,rx);g.addColorStop(0,color.replace('ALPHA',alpha));g.addColorStop(.42,color.replace('ALPHA',alpha*.45));g.addColorStop(1,color.replace('ALPHA',0));ctx.save();ctx.scale(1,ry/rx);ctx.fillStyle=g;ctx.fillRect(x-rx,y*rx/ry-rx,x*0+rx*2,rx*2);ctx.restore();}
-function frame(){t+=.002;ctx.clearRect(0,0,w,h);ctx.fillStyle='#030610';ctx.fillRect(0,0,w,h);
-const cx=w*.51+Math.sin(t*.7)*w*.012,cy=h*.51+Math.cos(t*.55)*h*.012,s=Math.min(w,h);
-cloud(cx-s*.12,cy,s*.43,s*.23,'rgba(48,100,158,ALPHA)',.17);
-cloud(cx-s*.22,cy-s*.035,s*.31,s*.16,'rgba(107,145,181,ALPHA)',.13);
-cloud(cx+s*.16,cy+s*.055,s*.32,s*.18,'rgba(153,105,128,ALPHA)',.095);
-cloud(cx-s*.06,cy+s*.1,s*.22,s*.11,'rgba(189,143,122,ALPHA)',.08);
-cloud(cx+s*.02,cy-s*.1,s*.16,s*.075,'rgba(92,143,177,ALPHA)',.11);
-ctx.save();ctx.globalCompositeOperation='screen';for(let i=0;i<5;i++){ctx.beginPath();ctx.ellipse(cx+Math.sin(t*.4+i)*s*.035,cy+Math.cos(t*.3+i)*s*.02,s*(.15+i*.047),s*(.045+i*.014),-.18+i*.09,0,Math.PI*2);ctx.strokeStyle='rgba(125,166,193,'+(0.018+i*.004)+')';ctx.lineWidth=1.1;ctx.stroke();}ctx.restore();
-for(const p of stars){const a=p.a*(.7+.3*Math.sin(t*1.5+p.p));ctx.fillStyle='rgba(205,220,239,'+a+')';ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.283);ctx.fill();}
-for(const p of dust){const x=cx+p.x*s,y=cy+p.y*s;ctx.fillStyle='rgba(185,204,218,.13)';ctx.beginPath();ctx.arc(x,y,p.s,0,6.283);ctx.fill();}
-requestAnimationFrame(frame)}
-addEventListener('resize',resize);resize();frame();})();
-</script></body></html>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#030610}.art{position:fixed;inset:0;width:100%;height:100%}.brand,.meta,.hint{position:fixed;color:#dce7ef;font-family:Arial,sans-serif;pointer-events:none;text-shadow:0 0 18px #91b9d455}.brand{top:25px;left:30px;font-size:17px;font-weight:600;letter-spacing:.34em}.meta{top:27px;right:30px;text-align:right;font-size:9px;line-height:1.9;letter-spacing:.2em;color:#b8c8d5}.hint{bottom:22px;left:30px;font-size:9px;letter-spacing:.18em;color:#aab9ca}.cloud{transform-origin:center;animation:drift 38s ease-in-out infinite alternate}.veil{animation:breathe 17s ease-in-out infinite alternate}@keyframes drift{from{transform:translate(-.5%,.2%) rotate(-1deg)}to{transform:translate(.7%,-.5%) rotate(1deg)}}@keyframes breathe{from{opacity:.72}to{opacity:1}}@media(max-width:600px){.brand{top:16px;left:16px}.meta{top:17px;right:16px;font-size:7px}.hint{left:16px;bottom:16px;font-size:8px}}
+</style></head><body>
+<svg class="art" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-label="Nebulosa suave y serena"><defs>
+<radialGradient id="blue"><stop stop-color="#6e9ab9" stop-opacity=".32"/><stop offset=".4" stop-color="#345e91" stop-opacity=".23"/><stop offset="1" stop-color="#142440" stop-opacity="0"/></radialGradient>
+<radialGradient id="warm"><stop stop-color="#d8b6a4" stop-opacity=".2"/><stop offset=".45" stop-color="#8b6d8b" stop-opacity=".13"/><stop offset="1" stop-color="#5b4e79" stop-opacity="0"/></radialGradient>
+<radialGradient id="mist"><stop stop-color="#b5c8d2" stop-opacity=".13"/><stop offset=".6" stop-color="#7189aa" stop-opacity=".07"/><stop offset="1" stop-color="#304c70" stop-opacity="0"/></radialGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="24"/></filter><filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
+<linearGradient id="dust"><stop stop-color="#07101e" stop-opacity="0"/><stop offset=".5" stop-color="#080d1b" stop-opacity=".58"/><stop offset="1" stop-color="#07101e" stop-opacity="0"/></linearGradient>
+</defs><rect width="1200" height="800" fill="#030610"/>
+<g fill="#c9d9e8">
+<circle cx="70" cy="120" r="1.4" opacity=".6"/><circle cx="155" cy="660" r="1" opacity=".6"/><circle cx="260" cy="90" r="1.2" opacity=".5"/><circle cx="340" cy="710" r="1.5" opacity=".45"/><circle cx="465" cy="160" r="1" opacity=".6"/><circle cx="560" cy="75" r="1.1" opacity=".5"/><circle cx="710" cy="690" r="1" opacity=".55"/><circle cx="830" cy="120" r="1.3" opacity=".6"/><circle cx="940" cy="630" r="1.1" opacity=".55"/><circle cx="1090" cy="240" r="1.4" opacity=".5"/><circle cx="1150" cy="720" r="1" opacity=".45"/><circle cx="190" cy="360" r="1" opacity=".4"/><circle cx="1020" cy="430" r="1.2" opacity=".5"/><circle cx="650" cy="330" r="1" opacity=".45"/><circle cx="390" cy="470" r="1.3" opacity=".4"/>
+</g>
+<g class="cloud">
+<ellipse cx="590" cy="405" rx="430" ry="235" fill="url(#blue)" filter="url(#blur)"/>
+<ellipse cx="485" cy="390" rx="320" ry="170" fill="url(#warm)" filter="url(#blur)"/>
+<ellipse cx="730" cy="430" rx="310" ry="200" fill="url(#blue)" filter="url(#blur)"/>
+<ellipse cx="640" cy="330" rx="280" ry="145" fill="url(#mist)" filter="url(#blur)"/>
+<ellipse cx="440" cy="480" rx="245" ry="125" fill="url(#warm)" filter="url(#blur)"/>
+<path d="M140 440 C270 260 410 300 520 350 S760 530 1040 300" fill="none" stroke="#8db2ce" stroke-opacity=".09" stroke-width="42" filter="url(#soft)"/>
+<path d="M210 520 C390 330 520 360 660 420 S850 460 1010 360" fill="none" stroke="#c3a5aa" stroke-opacity=".08" stroke-width="30" filter="url(#soft)"/>
+<ellipse cx="600" cy="405" rx="470" ry="150" fill="url(#dust)" transform="rotate(-12 600 405)"/>
+<ellipse cx="625" cy="385" rx="270" ry="110" fill="url(#mist)" filter="url(#blur)"/>
+</g><g class="veil"><g fill="#d9e5f1">
+<circle cx="360" cy="340" r="2" opacity=".45"/><circle cx="475" cy="515" r="1.6" opacity=".4"/><circle cx="700" cy="290" r="1.8" opacity=".45"/><circle cx="805" cy="445" r="1.5" opacity=".4"/><circle cx="570" cy="245" r="1.2" opacity=".4"/><circle cx="650" cy="560" r="1.6" opacity=".4"/><circle cx="900" cy="370" r="1.3" opacity=".35"/>
+</g></g></svg>
+<div class="brand">VØID</div><div class="meta">GENESIS COLLECTION<br>ARTIFACT 002 — STELLAR NURSERY</div><div class="hint">A QUIET PLACE AMONG THE STARS</div></body></html>
