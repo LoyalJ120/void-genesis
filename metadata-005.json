@@ -1,7 +1,6 @@
 {
   "name": "The Black Hole #005",
   "description": "An interactive animated 3D generative artwork from VØID — GENESIS. A luminous accretion disk orbits a black event horizon, with continuously moving plasma and particles. Viewers can rotate and zoom the scene.",
-  "image": "https://loyalj120.github.io/void-genesis/media/void-genesis-cover-optimized.jpg",
   "animation_url": "https://loyalj120.github.io/void-genesis/media/void-wormhole-auto-005.html",
   "attributes": [
     {
