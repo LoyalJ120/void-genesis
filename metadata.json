@@ -1,7 +1,6 @@
 {
   "name": "Nebula Core #001",
   "description": "A singular interactive cosmic artifact from VØID — GENESIS. Nebula Core explores the turbulent boundary between stellar birth, ionized gas, and gravitational darkness. The artwork is designed to be explored in motion: orbit the phenomenon and move closer to its luminous filaments.",
-  "image": "ipfs://REPLACE_WITH_PREVIEW_IMAGE_CID/nebula-core-001.png",
   "animation_url": "ipfs://REPLACE_WITH_ARTWORK_CID/nebula-core-001.html",
   "external_url": "https://REPLACE_WITH_PROJECT_SITE",
   "attributes": [
