@@ -1,8 +1,8 @@
 {
-  "name": "Event Horizon #002",
-  "description": "A one-of-one interactive generative 3D artifact from VØID — GENESIS. Explore the animated composition by orbiting and zooming.",
+  "name": "The Wormhole #002",
+  "description": "A one-of-one interactive 3D generative artwork from VØID — GENESIS. Explore the animated wormhole by orbiting and zooming.",
   "image": "https://loyalj120.github.io/void-genesis/media/void-genesis-cover-optimized.jpg",
-  "animation_url": "https://loyalj120.github.io/void-genesis/media/event-horizon-002.html",
+  "animation_url": "https://loyalj120.github.io/void-genesis/media/void-wormhole-002.html",
   "attributes": [
     {
       "trait_type": "Collection",
@@ -10,7 +10,7 @@
     },
     {
       "trait_type": "Artifact",
-      "value": "Event Horizon"
+      "value": "The Wormhole"
     },
     {
       "trait_type": "Edition",
@@ -26,7 +26,7 @@
     },
     {
       "trait_type": "Colorway",
-      "value": "Event Horizon"
+      "value": "Cosmic blue"
     }
   ],
   "background_color": "030609"
