@@ -1,33 +1,15 @@
 {
   "name": "Nebula Core #001",
   "description": "A singular interactive cosmic artifact from VØID — GENESIS. Nebula Core explores the turbulent boundary between stellar birth, ionized gas, and gravitational darkness. Explore the animated 3D artwork by orbiting and zooming.",
-  "image": "https://loyalj120.github.io/void-genesis/media/nebula-core-001-preview.svg",
-  "animation_url": "https://loyalj120.github.io/void-genesis/media/nebula-core-001.html",
+  "image": "https://loyalj120.github.io/void-genesis/media/void-genesis-cover-optimized.jpg",
+  "animation_url": "https://loyalj120.github.io/void-genesis/",
   "attributes": [
-    {
-      "trait_type": "Collection",
-      "value": "VØID — GENESIS"
-    },
-    {
-      "trait_type": "Artifact",
-      "value": "Nebula Core"
-    },
-    {
-      "trait_type": "Edition",
-      "value": "1/1"
-    },
-    {
-      "trait_type": "Medium",
-      "value": "Interactive 3D generative artwork"
-    },
-    {
-      "trait_type": "Interaction",
-      "value": "Orbit and zoom"
-    },
-    {
-      "trait_type": "Colorway",
-      "value": "Chromatic V3"
-    }
+    {"trait_type": "Collection", "value": "VØID — GENESIS"},
+    {"trait_type": "Artifact", "value": "Nebula Core"},
+    {"trait_type": "Edition", "value": "1/1"},
+    {"trait_type": "Medium", "value": "Interactive 3D generative artwork"},
+    {"trait_type": "Interaction", "value": "Orbit and zoom"},
+    {"trait_type": "Colorway", "value": "Chromatic V3"}
   ],
   "background_color": "030609"
 }
