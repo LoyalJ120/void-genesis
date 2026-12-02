@@ -1,8 +1,8 @@
 {
-  "name": "Solar Bloom #003",
-  "description": "A one-of-one interactive generative 3D artifact from VØID — GENESIS. Explore the animated composition by orbiting and zooming.",
+  "name": "The Pulsar #003",
+  "description": "A one-of-one interactive 3D generative artwork from VØID — GENESIS. Explore the animated pulsar by orbiting and zooming.",
   "image": "https://loyalj120.github.io/void-genesis/media/void-genesis-cover-optimized.jpg",
-  "animation_url": "https://loyalj120.github.io/void-genesis/media/solar-bloom-003.html",
+  "animation_url": "https://loyalj120.github.io/void-genesis/media/void-pulsar-003.html",
   "attributes": [
     {
       "trait_type": "Collection",
@@ -10,7 +10,7 @@
     },
     {
       "trait_type": "Artifact",
-      "value": "Solar Bloom"
+      "value": "The Pulsar"
     },
     {
       "trait_type": "Edition",
@@ -26,8 +26,8 @@
     },
     {
       "trait_type": "Colorway",
-      "value": "Solar Bloom"
+      "value": "Blue-white"
     }
   ],
-  "background_color": "030609"
+  "background_color": "02030a"
 }
