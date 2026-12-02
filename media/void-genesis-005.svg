@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+<title id="title">The Lumen Engine #005</title><desc id="desc">A radiant crystal engine suspended in a deep cosmic field, surrounded by luminous orbital rings and a distant spiral galaxy.</desc>
+<defs>
+ <radialGradient id="bg"><stop offset="0" stop-color="#162b49"/><stop offset=".55" stop-color="#070c1a"/><stop offset="1" stop-color="#02030a"/></radialGradient>
+ <radialGradient id="core"><stop stop-color="#fffde9"/><stop offset=".18" stop-color="#ffe8a3"/><stop offset=".42" stop-color="#f5a94f"/><stop offset=".72" stop-color="#5ccaff" stop-opacity=".55"/><stop offset="1" stop-color="#152b58" stop-opacity="0"/></radialGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8ffff" stop-opacity=".82"/><stop offset=".25" stop-color="#5dd8ff" stop-opacity=".12"/><stop offset=".58" stop-color="#fff2cb" stop-opacity=".35"/><stop offset="1" stop-color="#3c68b8" stop-opacity=".14"/></linearGradient>
+ <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b8f6ff"/><stop offset=".45" stop-color="#fff3d0"/><stop offset="1" stop-color="#54aaff"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+ <pattern id="stars" width="173" height="191" patternUnits="userSpaceOnUse"><circle cx="19" cy="22" r="1.3" fill="#d8efff"/><circle cx="104" cy="74" r=".8" fill="#fff"/><circle cx="61" cy="147" r="1" fill="#ffc878"/><circle cx="154" cy="169" r=".7" fill="#8cdcff"/></pattern>
+</defs>
+<rect width="1200" height="1200" fill="url(#bg)"/><rect width="1200" height="1200" fill="url(#stars)"/>
+<g opacity=".75"><path d="M-100 730 C190 450 290 910 590 600 S1000 300 1300 500" fill="none" stroke="#1c9ddd" stroke-width="70" opacity=".09" filter="url(#glow)"/><path d="M-80 800 C180 490 340 880 600 600 S990 320 1280 490" fill="none" stroke="#70dfff" stroke-width="2" opacity=".48"/></g>
+<g transform="translate(960 215) rotate(-20)"><ellipse rx="145" ry="58" fill="none" stroke="#acbaff" stroke-width="22" opacity=".12" filter="url(#glow)"/><ellipse rx="145" ry="58" fill="none" stroke="#a7cfff" stroke-width="2" opacity=".65"/><ellipse rx="96" ry="38" fill="none" stroke="#ffd9b0" stroke-width="1.5" opacity=".5"/><circle r="30" fill="#d6c8ff" opacity=".2" filter="url(#glow)"/><circle r="12" fill="#f7e7ff"/></g>
+<circle cx="600" cy="610" r="310" fill="#5bcfff" opacity=".09" filter="url(#glow)"/><circle cx="600" cy="610" r="210" fill="url(#core)" opacity=".9"/>
+<g fill="none" stroke="url(#ring)" stroke-linecap="round"><ellipse cx="600" cy="610" rx="475" ry="155" stroke-width="5" transform="rotate(-13 600 610)" opacity=".95"/><ellipse cx="600" cy="610" rx="425" ry="128" stroke-width="2" transform="rotate(22 600 610)" opacity=".72"/><ellipse cx="600" cy="610" rx="270" ry="390" stroke-width="3" transform="rotate(38 600 610)" opacity=".7"/><ellipse cx="600" cy="610" rx="220" ry="360" stroke-width="1.5" transform="rotate(-34 600 610)" opacity=".6"/></g>
+<g stroke="#e8faff" stroke-width="2" stroke-linejoin="round"><path d="M600 215 890 405 890 790 600 985 310 790 310 405Z" fill="url(#glass)"/><path d="M600 215 600 600 310 405Z" fill="#c9f5ff" fill-opacity=".12"/><path d="M600 215 890 405 600 600Z" fill="#fff1cb" fill-opacity=".16"/><path d="M310 405 600 600 310 790Z" fill="#62caff" fill-opacity=".12"/><path d="M890 405 600 600 890 790Z" fill="#ffe1a0" fill-opacity=".12"/><path d="M310 790 600 600 600 985Z" fill="#8ceaff" fill-opacity=".12"/><path d="M890 790 600 600 600 985Z" fill="#ffe5b3" fill-opacity=".12"/></g>
+<circle cx="600" cy="610" r="126" fill="#fff0c6" opacity=".28" filter="url(#glow)"/><circle cx="600" cy="610" r="78" fill="url(#core)"/><circle cx="600" cy="610" r="22" fill="#fffef0"/><circle cx="600" cy="610" r="8" fill="#fff"/>
+<g fill="#fff"><circle cx="306" cy="405" r="5"/><circle cx="890" cy="405" r="4"/><circle cx="600" cy="215" r="4"/><circle cx="310" cy="790" r="3"/><circle cx="890" cy="790" r="4"/><circle cx="600" cy="985" r="4"/></g>
+<g fill="#ffe8b7"><circle cx="205" cy="555" r="3"/><circle cx="1002" cy="696" r="2.5"/><circle cx="420" cy="275" r="2"/><circle cx="760" cy="940" r="2"/></g>
+<text x="600" y="1100" text-anchor="middle" fill="#cce7ff" font-family="Arial,sans-serif" font-size="22" letter-spacing="8" opacity=".75">VØID — GENESIS</text>
+</svg>
