@@ -1,0 +1,31 @@
+{
+  "name": "VØID — Black Hole",
+  "description": "A singularity suspended in the dark: an event horizon wrapped in a turbulent accretion disk, luminous photon rings, and orbiting plasma. Thousands of particles trace the flow of matter as the artwork evolves in autonomous motion. The viewer can also explore the scene by rotating the 3D view.\n\nAn artifact from the VØID universe.",
+  "animation_url": "https://loyalj120.github.io/void-genesis/black-hole-001.html",
+  "attributes": [
+    {
+      "trait_type": "Subject",
+      "value": "Black Hole"
+    },
+    {
+      "trait_type": "Visual",
+      "value": "Accretion Disk"
+    },
+    {
+      "trait_type": "Motion",
+      "value": "Autonomous Animation"
+    },
+    {
+      "trait_type": "Experience",
+      "value": "Interactive 3D"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "HTML / WebGL"
+    },
+    {
+      "trait_type": "Collection Universe",
+      "value": "VØID"
+    }
+  ]
+}
