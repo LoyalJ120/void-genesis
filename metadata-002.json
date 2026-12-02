@@ -1,32 +1,15 @@
 {
   "name": "The Wormhole #002",
   "description": "A one-of-one interactive 3D generative artwork from VØID — GENESIS. Explore the animated wormhole by orbiting and zooming.",
+  "image": "https://loyalj120.github.io/void-genesis/media/void-genesis-cover-optimized.jpg",
   "animation_url": "https://loyalj120.github.io/void-genesis/media/void-wormhole-002.html",
   "attributes": [
-    {
-      "trait_type": "Collection",
-      "value": "VØID — GENESIS"
-    },
-    {
-      "trait_type": "Artifact",
-      "value": "The Wormhole"
-    },
-    {
-      "trait_type": "Edition",
-      "value": "1/1"
-    },
-    {
-      "trait_type": "Medium",
-      "value": "Interactive 3D generative artwork"
-    },
-    {
-      "trait_type": "Interaction",
-      "value": "Orbit and zoom"
-    },
-    {
-      "trait_type": "Colorway",
-      "value": "Cosmic blue"
-    }
+    {"trait_type": "Collection", "value": "VØID — GENESIS"},
+    {"trait_type": "Artifact", "value": "The Wormhole"},
+    {"trait_type": "Edition", "value": "1/1"},
+    {"trait_type": "Medium", "value": "Interactive 3D generative artwork"},
+    {"trait_type": "Interaction", "value": "Orbit and zoom"},
+    {"trait_type": "Colorway", "value": "Cosmic blue"}
   ],
   "background_color": "030609"
 }
