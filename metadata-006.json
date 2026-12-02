@@ -1,0 +1,33 @@
+{
+  "name": "The Lumen Engine #006",
+  "description": "An autonomous generative cosmic artwork from VØID — GENESIS. A luminous crystal engine drifts and pulses while orbital light and stardust move continuously; no viewer interaction is required.",
+  "image": "https://loyalj120.github.io/void-genesis/media/void-genesis-006.svg",
+  "animation_url": "https://loyalj120.github.io/void-genesis/media/void-genesis-auto-006.html",
+  "attributes": [
+    {
+      "trait_type": "Collection",
+      "value": "VØID — GENESIS"
+    },
+    {
+      "trait_type": "Artifact",
+      "value": "The Lumen Engine"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "1/1"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Autonomous generative cosmic artwork"
+    },
+    {
+      "trait_type": "Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Colorway",
+      "value": "Ice blue / solar gold"
+    }
+  ],
+  "background_color": "02030a"
+}
