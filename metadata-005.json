@@ -1,8 +1,8 @@
 {
-  "name": "The Wormhole #005",
-  "description": "An autonomous animated 3D generative artwork from VØID — GENESIS. The wormhole and particles move continuously; no viewer interaction is required.",
-  "image": "https://loyalj120.github.io/void-genesis/media/void-genesis-cover-optimized.jpg",
-  "animation_url": "https://loyalj120.github.io/void-genesis/media/void-wormhole-auto-005.html",
+  "name": "The Lumen Engine #005",
+  "description": "An autonomous generative cosmic artwork from VØID — GENESIS. A luminous crystal engine drifts and pulses while orbital light and stardust move continuously; no viewer interaction is required.",
+  "image": "https://loyalj120.github.io/void-genesis/media/void-genesis-005.svg",
+  "animation_url": "https://loyalj120.github.io/void-genesis/media/void-genesis-auto-005.html",
   "attributes": [
     {
       "trait_type": "Collection",
@@ -10,7 +10,7 @@
     },
     {
       "trait_type": "Artifact",
-      "value": "The Wormhole"
+      "value": "The Lumen Engine"
     },
     {
       "trait_type": "Edition",
@@ -18,7 +18,7 @@
     },
     {
       "trait_type": "Medium",
-      "value": "Autonomous animated 3D generative artwork"
+      "value": "Autonomous generative cosmic artwork"
     },
     {
       "trait_type": "Interaction",
@@ -26,7 +26,7 @@
     },
     {
       "trait_type": "Colorway",
-      "value": "Blue-white"
+      "value": "Ice blue / solar gold"
     }
   ],
   "background_color": "02030a"
