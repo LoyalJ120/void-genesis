@@ -1,6 +1,6 @@
 {
-  "name": "The Wormhole #005",
-  "description": "An autonomous animated 3D generative artwork from VØID — GENESIS. The wormhole and particles move continuously; no viewer interaction is required.",
+  "name": "The Black Hole #005",
+  "description": "An interactive animated 3D generative artwork from VØID — GENESIS. A luminous accretion disk orbits a black event horizon, with continuously moving plasma and particles. Viewers can rotate and zoom the scene.",
   "image": "https://loyalj120.github.io/void-genesis/media/void-genesis-cover-optimized.jpg",
   "animation_url": "https://loyalj120.github.io/void-genesis/media/void-wormhole-auto-005.html",
   "attributes": [
@@ -10,7 +10,7 @@
     },
     {
       "trait_type": "Artifact",
-      "value": "The Wormhole"
+      "value": "The Black Hole"
     },
     {
       "trait_type": "Edition",
@@ -18,16 +18,16 @@
     },
     {
       "trait_type": "Medium",
-      "value": "Autonomous animated 3D generative artwork"
+      "value": "Interactive 3D generative artwork"
     },
     {
       "trait_type": "Interaction",
-      "value": "None"
+      "value": "Orbit controls"
     },
     {
       "trait_type": "Colorway",
-      "value": "Blue-white"
+      "value": "Amber-black"
     }
   ],
-  "background_color": "02030a"
+  "background_color": "020207"
 }
