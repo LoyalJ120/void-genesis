@@ -1,0 +1,33 @@
+{
+  "name": "Solar Bloom #003",
+  "description": "A one-of-one interactive generative 3D artifact from VØID — GENESIS. Explore the animated composition by orbiting and zooming.",
+  "image": "https://loyalj120.github.io/void-genesis/media/void-genesis-cover-optimized.jpg",
+  "animation_url": "https://loyalj120.github.io/void-genesis/media/solar-bloom-003.html",
+  "attributes": [
+    {
+      "trait_type": "Collection",
+      "value": "VØID — GENESIS"
+    },
+    {
+      "trait_type": "Artifact",
+      "value": "Solar Bloom"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "1/1"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Interactive 3D generative artwork"
+    },
+    {
+      "trait_type": "Interaction",
+      "value": "Orbit and zoom"
+    },
+    {
+      "trait_type": "Colorway",
+      "value": "Solar Bloom"
+    }
+  ],
+  "background_color": "030609"
+}
